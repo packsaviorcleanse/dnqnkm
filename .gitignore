@@ -1,0 +1,21 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+node_modules
+dist/
+coverage/
+var/
+reports/
+capture/
+.demo-output/
+.env
+.env.*
+!.env.example
+config/targets.json
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.log
+*.pem
+*.key
+*.p12
+.DS_Store
